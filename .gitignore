@@ -2,6 +2,7 @@ node_modules
 dist
 dist-ssr
 .vite
+.claude/
 
 # Logs
 npm-debug.log*

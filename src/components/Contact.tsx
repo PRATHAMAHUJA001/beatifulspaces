@@ -118,8 +118,8 @@ export default function Contact() {
             >
               {[
                 { label: 'Instagram', href: 'https://instagram.com/beautiful_spaces_id' },
-                { label: 'Facebook', href: '#' },
-                { label: 'LinkedIn', href: '#' },
+                { label: 'Facebook', href: 'https://www.facebook.com/Beautifulspacesinteriordesign' },
+                { label: 'LinkedIn', href: 'https://www.linkedin.com/in/janine-nairn-73a35878/' },
               ].map((social) => (
                 <a
                   key={social.label}

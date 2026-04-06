@@ -43,7 +43,7 @@ export default function Footer() {
               <p>Perth, Western Australia</p>
             </div>
             <div className="flex gap-4 mt-6">
-              <a href="#" className="font-sans text-xs text-warm-gray hover:text-gold transition-colors duration-300 tracking-wide">Instagram</a>
+              <a href="https://instagram.com/beautiful_spaces_id" target="_blank" rel="noopener noreferrer" className="font-sans text-xs text-warm-gray hover:text-gold transition-colors duration-300 tracking-wide">Instagram</a>
               <a href="https://www.facebook.com/Beautifulspacesinteriordesign" target="_blank" rel="noopener noreferrer" className="font-sans text-xs text-warm-gray hover:text-gold transition-colors duration-300 tracking-wide">Facebook</a>
               <a href="https://www.linkedin.com/in/janine-nairn-73a35878/" target="_blank" rel="noopener noreferrer" className="font-sans text-xs text-warm-gray hover:text-gold transition-colors duration-300 tracking-wide">LinkedIn</a>
             </div>
